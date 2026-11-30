@@ -20,8 +20,8 @@ adição, subtração, multiplicação e divisão.
 1. Clone o repositório:
 
    ```bash
-   git clone https://github.com/MarcosMay16/calculadora-python.git
-   cd calculadora-python
+   git clone https://github.com/MarcosMay16/calculadora-py.git
+   cd calculadora-py
    ```
 
 2. Execute o programa:
